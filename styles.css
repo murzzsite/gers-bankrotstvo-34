@@ -13,7 +13,7 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--f-t);overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--f-t);overflow-x:clip}
 img,svg{max-width:100%;display:block}
 a{color:var(--green)}
 h1,h2,h3{font-family:var(--f-d);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere;margin:0}
@@ -41,7 +41,7 @@ p{margin:0}
 .btn--ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 
 /* hero */
-.hero{padding:56px 0 72px}
+.hero{padding:56px 0 72px;overflow:hidden}
 .hero__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .hero__place{color:var(--mute);font-size:17px;margin-bottom:16px}
 .hero h1{font-size:clamp(40px,6.2vw,78px);letter-spacing:-.03em;line-height:1.02}
@@ -228,4 +228,13 @@ footer{padding:32px 0;border-top:1px solid var(--line);font-size:15px;color:var(
 @media (prefers-reduced-motion:reduce){
   .sheet,.steps li,.steps span,.pick__opts button{transition:none}
   .pick__res .in{animation:none}
+}
+@media (min-width:961px) and (max-height:820px){
+  .scene h2{font-size:38px}
+  .scene__hint{margin:6px 0 12px}
+  .steps{gap:0}
+  .steps li{padding:7px 0 7px 46px}
+  .steps li::before{top:5px}
+  .steps b{font-size:19px}
+  .scene__fig svg{max-height:calc(100vh - 140px);margin-inline:auto;width:auto}
 }
