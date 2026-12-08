@@ -1,0 +1,40 @@
+{
+  "siteName": "Ваш юрист 34",
+  "siteUrl": "https://urist-34.ru",
+  "lang": "ru",
+  "repo": "murzzsite/gers-bankrotstvo-34",
+  "ref": "ZTYT85EDBC",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Полезные статьи от Ваш юрист 34",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Ваш юрист 34",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте заявку: разберём вашу ситуацию и подскажем следующий шаг.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#form",
+  "disclaimer": "Статья носит информационный характер и не является юридической консультацией. Результат зависит от обстоятельств дела и решения суда или другого органа.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "b32b735ed27ac8a53b9f20a12e08a8ce",
+  "previewSecret": "39e17bd79085420d",
+  "theme": {
+    "accent": "var(--green)",
+    "accent-soft": "var(--green-soft)",
+    "bg": "var(--paper)",
+    "surface": "var(--white)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--mute)",
+    "line": "var(--line)"
+  }
+}
