@@ -3,14 +3,6 @@
   "updated": "2026-12-08",
   "awaiting": [
     {
-      "slug": "bankrotstvo-mfc-ili-sud",
-      "path": "articles/bankrotstvo-mfc-ili-sud.md",
-      "title": "Банкротство через МФЦ или через суд: как понять, какой путь ваш",
-      "description": "Чем банкротство физлица через МФЦ отличается от судебного, кому подходит каждый путь, сколько стоит помощь юриста в Волгограде.",
-      "reading_time": "3 мин чтения",
-      "preview_url": "https://urist-34.ru/blog/preview/51eb11b53dc3/bankrotstvo-mfc-ili-sud/"
-    },
-    {
       "slug": "strahovaya-zanizila-vyplatu-osago",
       "path": "articles/strahovaya-zanizila-vyplatu-osago.md",
       "title": "Страховая занизила выплату по ОСАГО или отказала: порядок действий",
@@ -20,5 +12,12 @@
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "bankrotstvo-mfc-ili-sud",
+      "title": "Банкротство через МФЦ или через суд: как понять, какой путь ваш",
+      "url": "https://urist-34.ru/blog/bankrotstvo-mfc-ili-sud/",
+      "date": "2026-12-08"
+    }
+  ]
 }
