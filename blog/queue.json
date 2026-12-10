@@ -9,14 +9,6 @@
       "description": "Список документов для судебного банкротства физического лица и что подготовить для МФЦ: долги, имущество, доходы, сделки. Волгоград.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://urist-34.ru/blog/preview/aa3d1379b372/dokumenty-dlya-bankrotstva-fizlica/"
-    },
-    {
-      "slug": "uscherb-s-vinovnika-dtp",
-      "path": "articles/uscherb-s-vinovnika-dtp.md",
-      "title": "Страховой выплаты не хватает на ремонт: как взыскать ущерб с виновника ДТП",
-      "description": "Когда разницу между страховой выплатой и стоимостью ремонта можно требовать с виновника ДТП, какие документы собрать. Юрист в Волгограде.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://urist-34.ru/blog/preview/ccd268508ff3/uscherb-s-vinovnika-dtp/"
     }
   ],
   "scheduled": [
@@ -24,6 +16,11 @@
       "slug": "strahovaya-zanizila-vyplatu-osago",
       "title": "Страховая занизила выплату по ОСАГО или отказала: порядок действий",
       "date": "2026-12-11"
+    },
+    {
+      "slug": "uscherb-s-vinovnika-dtp",
+      "title": "Страховой выплаты не хватает на ремонт: как взыскать ущерб с виновника ДТП",
+      "date": "2026-12-14"
     }
   ],
   "published": [
