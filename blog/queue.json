@@ -1,6 +1,6 @@
 {
   "site": "https://urist-34.ru",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "awaiting": [
     {
       "slug": "dokumenty-dlya-bankrotstva-fizlica",
@@ -13,17 +13,18 @@
   ],
   "scheduled": [
     {
-      "slug": "strahovaya-zanizila-vyplatu-osago",
-      "title": "Страховая занизила выплату по ОСАГО или отказала: порядок действий",
-      "date": "2026-12-11"
-    },
-    {
       "slug": "uscherb-s-vinovnika-dtp",
       "title": "Страховой выплаты не хватает на ремонт: как взыскать ущерб с виновника ДТП",
       "date": "2026-12-14"
     }
   ],
   "published": [
+    {
+      "slug": "strahovaya-zanizila-vyplatu-osago",
+      "title": "Страховая занизила выплату по ОСАГО или отказала: порядок действий",
+      "url": "https://urist-34.ru/blog/strahovaya-zanizila-vyplatu-osago/",
+      "date": "2026-12-11"
+    },
     {
       "slug": "bankrotstvo-mfc-ili-sud",
       "title": "Банкротство через МФЦ или через суд: как понять, какой путь ваш",
