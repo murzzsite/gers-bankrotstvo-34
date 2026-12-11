@@ -1,0 +1,24 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Заявки на почту | Ваш юрист 34</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}body{background:#F3F6F4;color:#15232D;font:18px/1.55 'PT Sans',sans-serif}main{max-width:680px;margin:0 auto;padding:26px 18px 56px}h1{font:700 32px/1.15 'PT Serif',serif;margin-bottom:12px}ol{padding-left:22px}li{margin:14px 0}pre{background:#fff;border-radius:12px;padding:14px;font-size:13px;overflow:auto;max-height:300px}button{font:700 18px 'PT Sans';background:#0E6E5C;color:#fff;border:0;border-radius:10px;padding:12px 20px;margin:12px 0;cursor:pointer}a{color:#0E6E5C}</style></head><body><main>
+<h1>Заявки с сайта на вашу почту</h1>
+<p>Один раз, минут десять, с компьютера. Нужен любой аккаунт Google, письма при этом будут приходить на Яндекс.</p>
+<ol>
+<li>Нажмите кнопку и скопируйте текст.<br><button id="b">Скопировать</button>
+<pre id="c">var TO = 'ВПИШИТЕ_СВОЮ_ПОЧТУ';
+
+function doPost(e) {
+  var d = JSON.parse(e.postData.contents);
+  if (d._secret !== '') return ContentService.createTextOutput('forbidden');
+  var text = 'Имя: ' + (d.name || '-') + '\nТелефон: ' + (d.phone || d.contact || '-') + '\nСообщение: ' + (d.comment || d.message || '-') + '\nСтраница: ' + (d.page_url || '-');
+  MailApp.sendEmail(TO, 'Новая заявка с сайта urist-34.ru', text);
+  return ContentService.createTextOutput('ok');
+}</pre></li>
+<li>Откройте <a href="https://script.google.com" target="_blank" rel="noopener">script.google.com</a>, нажмите «Новый проект», удалите всё в окне и вставьте текст.</li>
+<li>В первой строке вместо ВПИШИТЕ_СВОЮ_ПОЧТУ напишите свой адрес. Кавычки оставьте. Нажмите значок дискеты.</li>
+<li>«Начать развертывание», затем «Новое развертывание». Нажмите шестерёнку и выберите «Веб-приложение».</li>
+<li>«Запуск от имени»: Я. «У кого есть доступ»: Все. Нажмите «Развернуть».</li>
+<li>Разрешите доступ. Если Google напишет, что приложение не проверено: «Дополнительные настройки», затем «Перейти». Это ваш собственный скрипт.</li>
+<li>Скопируйте «URL веб-приложения» и пришлите нам в чат. Дальше подключим сами.</li>
+</ol></main>
+<script>document.getElementById('b').onclick=function(){navigator.clipboard.writeText(document.getElementById('c').innerText);this.textContent='Скопировано'}</script></body></html>
