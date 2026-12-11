@@ -9,7 +9,7 @@
 
 function doPost(e) {
   var d = JSON.parse(e.postData.contents);
-  if (d._secret !== '') return ContentService.createTextOutput('forbidden');
+  if (d._secret !== 'cd56fa2b4e8665ec62228970') return ContentService.createTextOutput('forbidden');
   var text = 'Имя: ' + (d.name || '-') + '\nТелефон: ' + (d.phone || d.contact || '-') + '\nСообщение: ' + (d.comment || d.message || '-') + '\nСтраница: ' + (d.page_url || '-');
   MailApp.sendEmail(TO, 'Новая заявка с сайта urist-34.ru', text);
   return ContentService.createTextOutput('ok');
