@@ -1,5 +1,7 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/ZTYT85EDBC';
 const BOT_LINK = 'https://t.me/Sergei_urist_bankrotstvo_bot';
+// копия заявки на почту клиента (его скрипт Google Apps)
+const MAIL_COPY = 'https://script.google.com/macros/s/AKfycbzv6s9ktFs09dyjOcmM5i2RChpiGEavWAz5z_IifW2_bCNMAaGe2X_IXN5BtUiBodOj/exec';
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, c = document) => c.querySelector(s);
@@ -109,6 +111,11 @@ const BOT_LINK = 'https://t.me/Sergei_urist_bankrotstvo_bot';
     payload.phone = payload.contact;
     payload.comment = 'Вопрос: ' + payload.service + (payload.comment ? '. ' + payload.comment : '');
     delete payload.consent; delete payload._gotcha;
+    // не ждём ответ и не показываем ошибку: основная отправка от почты не зависит
+    safe(() => {
+      const copy = Object.assign({}, payload, { page_url: location.href, _secret: 'cd56fa2b4e8665ec62228970' });
+      fetch(MAIL_COPY, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(copy) }).catch(err => console.warn(err));
+    });
     btn.disabled = true; btn.textContent = 'Отправляем...';
     const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 8000);
     try {
