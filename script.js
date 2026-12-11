@@ -1,7 +1,7 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/ZTYT85EDBC';
 const BOT_LINK = 'https://t.me/Sergei_urist_bankrotstvo_bot';
 // копия заявки на почту клиента (его скрипт Google Apps)
-const MAIL_COPY = 'https://script.google.com/macros/s/AKfycbzv6s9ktFs09dyjOcmM5i2RChpiGEavWAz5z_IifW2_bCNMAaGe2X_IXN5BtUiBodOj/exec';
+const MAIL_COPY = 'https://script.google.com/macros/s/AKfycby3MlsLhYGiADutzVghVoRwFGNReqj5gI2k4uZMr6KRqIdmSQjBTNK0pJq81uWos8qd/exec';
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, c = document) => c.querySelector(s);
