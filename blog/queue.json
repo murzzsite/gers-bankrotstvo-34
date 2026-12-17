@@ -1,6 +1,6 @@
 {
   "site": "https://urist-34.ru",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "awaiting": [
     {
       "slug": "dokumenty-dlya-bankrotstva-fizlica",
@@ -19,14 +19,14 @@
       "preview_url": "https://urist-34.ru/blog/preview/50c23f214f95/proverka-dogovora-pered-podpisaniem/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "posledstviya-bankrotstva-fizlica",
       "title": "Последствия банкротства физлица: что меняется и какие долги остаются",
+      "url": "https://urist-34.ru/blog/posledstviya-bankrotstva-fizlica/",
       "date": "2026-12-17"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "uscherb-s-vinovnika-dtp",
       "title": "Страховой выплаты не хватает на ремонт: как взыскать ущерб с виновника ДТП",
