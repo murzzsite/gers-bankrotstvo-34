@@ -1,6 +1,6 @@
 {
   "site": "https://urist-34.ru",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [
     {
       "slug": "dokumenty-dlya-bankrotstva-fizlica",
@@ -9,6 +9,22 @@
       "description": "Список документов для судебного банкротства физического лица и что подготовить для МФЦ: долги, имущество, доходы, сделки. Волгоград.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://urist-34.ru/blog/preview/aa3d1379b372/dokumenty-dlya-bankrotstva-fizlica/"
+    },
+    {
+      "slug": "imushchestvo-bankrotstvo",
+      "path": "articles/imushchestvo-bankrotstvo.md",
+      "title": "Имущество при банкротстве: что следует выяснить у юриста до подачи заявления",
+      "description": "До обсуждения процедуры полезно записать всё имущество: недвижимость, автомобиль, доли, сбережения и другие активы. Имущество при банкротстве: что следует выяснить у юриста до подачи заявления.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://urist-34.ru/blog/preview/ced189e144d7/imushchestvo-bankrotstvo/"
+    },
+    {
+      "slug": "pervaya-konsultaciya-dolgi",
+      "path": "articles/pervaya-konsultaciya-dolgi.md",
+      "title": "Первичная консультация по долгам: что спросить юриста перед выбором пути",
+      "description": "Составьте таблицу кредиторов, остатков задолженности, ежемесячных платежей и просрочек. Первичная консультация по долгам: что спросить юриста перед выбором пути.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://urist-34.ru/blog/preview/b18efe361c07/pervaya-konsultaciya-dolgi/"
     },
     {
       "slug": "proverka-dogovora-pered-podpisaniem",

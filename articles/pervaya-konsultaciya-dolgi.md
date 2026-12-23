@@ -4,6 +4,7 @@ description: "Составьте таблицу кредиторов, остат
 slug: "pervaya-konsultaciya-dolgi"
 category: "Юридические вопросы"
 status: draft
+notified: true
 ---
 
 ## Опишите проблему

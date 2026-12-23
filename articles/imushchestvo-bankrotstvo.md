@@ -4,6 +4,7 @@ description: "До обсуждения процедуры полезно зап
 slug: "imushchestvo-bankrotstvo"
 category: "Юридические вопросы"
 status: draft
+notified: true
 ---
 
 ## Составьте полный список
