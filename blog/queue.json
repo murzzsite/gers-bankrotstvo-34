@@ -11,22 +11,6 @@
       "preview_url": "https://urist-34.ru/blog/preview/aa3d1379b372/dokumenty-dlya-bankrotstva-fizlica/"
     },
     {
-      "slug": "imushchestvo-bankrotstvo",
-      "path": "articles/imushchestvo-bankrotstvo.md",
-      "title": "Имущество при банкротстве: что следует выяснить у юриста до подачи заявления",
-      "description": "До обсуждения процедуры полезно записать всё имущество: недвижимость, автомобиль, доли, сбережения и другие активы. Имущество при банкротстве: что следует выяснить у юриста до подачи заявления.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://urist-34.ru/blog/preview/ced189e144d7/imushchestvo-bankrotstvo/"
-    },
-    {
-      "slug": "pervaya-konsultaciya-dolgi",
-      "path": "articles/pervaya-konsultaciya-dolgi.md",
-      "title": "Первичная консультация по долгам: что спросить юриста перед выбором пути",
-      "description": "Составьте таблицу кредиторов, остатков задолженности, ежемесячных платежей и просрочек. Первичная консультация по долгам: что спросить юриста перед выбором пути.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://urist-34.ru/blog/preview/b18efe361c07/pervaya-konsultaciya-dolgi/"
-    },
-    {
       "slug": "proverka-dogovora-pered-podpisaniem",
       "path": "articles/proverka-dogovora-pered-podpisaniem.md",
       "title": "Как проверить договор до подписания",
@@ -35,8 +19,20 @@
       "preview_url": "https://urist-34.ru/blog/preview/50c23f214f95/proverka-dogovora-pered-podpisaniem/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "pervaya-konsultaciya-dolgi",
+      "title": "Первичная консультация по долгам: что спросить юриста перед выбором пути",
+      "date": "2026-12-26"
+    }
+  ],
   "published": [
+    {
+      "slug": "imushchestvo-bankrotstvo",
+      "title": "Имущество при банкротстве: что следует выяснить у юриста до подачи заявления",
+      "url": "https://urist-34.ru/blog/imushchestvo-bankrotstvo/",
+      "date": "2026-12-23"
+    },
     {
       "slug": "posledstviya-bankrotstva-fizlica",
       "title": "Последствия банкротства физлица: что меняется и какие долги остаются",

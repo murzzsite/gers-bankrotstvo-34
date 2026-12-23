@@ -5,6 +5,7 @@ slug: "pervaya-konsultaciya-dolgi"
 category: "Юридические вопросы"
 status: approved
 notified: true
+date: 2026-12-26
 ---
 
 ## Опишите проблему
