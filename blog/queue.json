@@ -1,6 +1,6 @@
 {
   "site": "https://urist-34.ru",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [
     {
       "slug": "dokumenty-dlya-bankrotstva-fizlica",
@@ -9,14 +9,6 @@
       "description": "Список документов для судебного банкротства физического лица и что подготовить для МФЦ: долги, имущество, доходы, сделки. Волгоград.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://urist-34.ru/blog/preview/aa3d1379b372/dokumenty-dlya-bankrotstva-fizlica/"
-    },
-    {
-      "slug": "proverka-dogovora-pered-podpisaniem",
-      "path": "articles/proverka-dogovora-pered-podpisaniem.md",
-      "title": "Как проверить договор до подписания",
-      "description": "На какие пункты договора смотреть до подписи: предмет, деньги, сроки, ответственность и расторжение. Когда стоит показать договор юристу. Волгоград.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://urist-34.ru/blog/preview/50c23f214f95/proverka-dogovora-pered-podpisaniem/"
     }
   ],
   "scheduled": [
@@ -24,6 +16,11 @@
       "slug": "pervaya-konsultaciya-dolgi",
       "title": "Первичная консультация по долгам: что спросить юриста перед выбором пути",
       "date": "2026-12-26"
+    },
+    {
+      "slug": "proverka-dogovora-pered-podpisaniem",
+      "title": "Как проверить договор до подписания",
+      "date": "2026-12-29"
     }
   ],
   "published": [
