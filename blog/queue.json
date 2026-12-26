@@ -1,6 +1,6 @@
 {
   "site": "https://urist-34.ru",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "awaiting": [
     {
       "slug": "dokumenty-dlya-bankrotstva-fizlica",
@@ -13,17 +13,18 @@
   ],
   "scheduled": [
     {
-      "slug": "pervaya-konsultaciya-dolgi",
-      "title": "Первичная консультация по долгам: что спросить юриста перед выбором пути",
-      "date": "2026-12-26"
-    },
-    {
       "slug": "proverka-dogovora-pered-podpisaniem",
       "title": "Как проверить договор до подписания",
       "date": "2026-12-29"
     }
   ],
   "published": [
+    {
+      "slug": "pervaya-konsultaciya-dolgi",
+      "title": "Первичная консультация по долгам: что спросить юриста перед выбором пути",
+      "url": "https://urist-34.ru/blog/pervaya-konsultaciya-dolgi/",
+      "date": "2026-12-26"
+    },
     {
       "slug": "imushchestvo-bankrotstvo",
       "title": "Имущество при банкротстве: что следует выяснить у юриста до подачи заявления",
